@@ -57,6 +57,6 @@ Migrated from Vite to the Next.js App Router to improve rendering and ensure imp
 ## Connect
 
 - Website: [maadan.dev](https://maadan.dev)
-- LinkedIn: [Connect with me](https://www.linkedin.com/)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/abdulyekeenmaadan)
 - GitHub: [@maadan-dev](https://github.com/maadan-dev)
 - Email: maadan.dev@gmail.com
