@@ -1,62 +1,66 @@
 # Yekeen Maadan
 
-Software developer and AI Engineering Fellow building practical software solutions, automation tools, and LLM-powered applications.
+Software developer and AI Engineering Fellow at Learn2Earn (Talent Nation), focused on Python, backend engineering and LLM-powered applications.
 
-Currently pursuing AI Engineering at **Learn2Earn**, with a focus on backend development, AI integrations, and applied LLM systems.
+I enjoy breaking down technical problems, building practical software and understanding the systems behind what I ship.
 
-## Projects
+## Selected Projects
 
 ### [NextRole NG](https://nextroleng.tech)
-An AI-powered CV analysis and improvement platform built for the Nigerian job market.
+AI-powered CV analysis and optimization platform for the Nigerian job market.
 
-- Uses LLMs to analyse CVs against job requirements and generate actionable feedback.
-- Supports CV document processing, improved bullet points, and downloadable results.
-- Built with Go, React, TypeScript, Tailwind CSS, Groq, and Supabase.
+- Two-stage LLM pipeline for structured CV extraction and role-specific content generation.
+- Go backend, Groq API, React, TypeScript and Supabase.
+- PDF/DOCX extraction, SSE streaming and role-specific prompt modules.
 
-### [Tools by Maadan](https://tools.maadan.dev)
-A document automation platform that turns form submissions into professional legal and business documents.
+### [Python Dojo](https://github.com/maadan-dev/python-dojo)
+A deliberate practice repository containing 80 programming drills across recursion, Big O, hashing and decorators.
 
-- Generates documents such as deeds and agreements from structured form inputs.
-- Built to reduce repetitive manual document preparation.
-- Built with Next.js and React PDF.
+- Three difficulty levels per topic.
+- Starter exercises, test suites, worked solutions and complexity explanations.
+- Includes an assessment arena covering all four topics.
 
 ### [Python Project Series](https://github.com/maadan-dev/python-project-series)
-A progression of Python projects built to strengthen programming fundamentals through practical implementation.
+Five progressively built Python projects, from CLI applications to a deployed FastAPI invoice API.
 
-- CLI applications and problem-solving projects.
-- An AI agent with persistent memory.
-- A PDF invoice generator.
-- A Sudoku game using backtracking.
+- Persistent LLM conversations, PDF generation and algorithmic problem-solving.
+- FastAPI, Pydantic, SQLite and Flet.
 
-The focus is on understanding the core logic and building without AI writing it for me.
+### [Habit Tracker](https://github.com/maadan-dev/habit-tracker)
+Collaborative cohort project: a Python CLI habit tracker with streak calculations, persistent storage, summaries and CSV export.
 
 ### [Maadan Dev](https://maadan.dev)
-My personal developer portfolio.
+Personal developer portfolio documenting projects, technical learning and client work.
 
-Migrated from Vite to the Next.js App Router to improve rendering and ensure important page content is available in the initial server-rendered HTML.
+## Cohort Contributions
+
+- Contributed test cases, starter stubs and documentation to weekly Python drills.
+- Reviewed a fellow's pull request.
+- Created learning resources adopted by other fellows.
+- Facilitated a group session on Python decorators.
 
 ## Technologies
 
 **Languages:** Python · Go · JavaScript · TypeScript
 
+**Backend & Data:** FastAPI · SQLite · Pydantic · REST APIs · Supabase
+
+**AI & LLMs:** Groq API · Gemini API · Prompt Engineering · LLM Applications
+
 **Frontend:** React · Next.js · Tailwind CSS
 
-**Backend & Data:** Go standard library · Supabase · REST APIs · SQL
+**Engineering:** Git · GitHub · Testing · Data Structures & Algorithms
 
-**AI Engineering:** LLM integrations · Prompt Engineering · AI-powered applications
+## Currently Focused On
 
-**Tools & Platforms:** Git · GitHub · Vercel · Render
-
-## Currently Learning
-
-- Backend engineering with Python and Go
-- Data structures and algorithms
-- LLM application development
-- Building reliable, maintainable software systems
+- Backend engineering with Python
+- Data structures and algorithmic problem-solving
+- Building software with greater independence
+- Reliable LLM application development
 
 ## Connect
 
-- Website: [Maadan Dev](https://maadan.dev)
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/abdulyekeenmaadan)
+- Website: [maadan.dev](https://maadan.dev)
+- LinkedIn: [Abdulyekeen Maadan](https://www.linkedin.com/in/abdulyekeenmaadan)
 - GitHub: [@maadan-dev](https://github.com/maadan-dev)
 - Email: maadan.dev@gmail.com
