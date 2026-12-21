@@ -24,6 +24,9 @@
   <a href="https://github.com/maadan-dev/nextrole-ng/actions/workflows/go-ci.yml">
     <img src="https://github.com/maadan-dev/nextrole-ng/actions/workflows/go-ci.yml/badge.svg" alt="Go Backend CI" />
   </a>
+  <a href="https://github.com/maadan-dev/python-project-series/actions/workflows/ci.yml">
+    <img src="https://github.com/maadan-dev/python-project-series/actions/workflows/ci.yml/badge.svg" alt="Invoice API CI" />
+  </a>
 </p>
 
 ---
