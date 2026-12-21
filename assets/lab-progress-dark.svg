@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 148" width="1200" height="148" role="img" aria-label="AI Engineering Lab 6-Stage Build Roadmap">
+  <defs>
+    <linearGradient id="railDone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="146" rx="14" fill="#0b0f17" stroke="#1e293b" stroke-width="1.2" />
+
+  <text x="28" y="34" class="mono" font-size="11" font-weight="700" letter-spacing="1.8" fill="#64748b">AI ENGINEERING LAB · BUILD TRACK</text>
+  <text x="1172" y="34" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="#34d399">2 / 6 LABS SHIPPED · 30/30 PYTEST PASSING</text>
+
+  <!-- Progress rail -->
+  <line x1="60" y1="68" x2="1140" y2="68" stroke="#1e293b" stroke-width="3" stroke-linecap="round" />
+  <line x1="60" y1="68" x2="430" y2="68" stroke="url(#railDone)" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Stage 1: Completed -->
+  <g transform="translate(100, 68)">
+    <circle cx="0" cy="0" r="11" fill="#064e3b" stroke="#34d399" stroke-width="2" />
+    <path d="M -4 0.5 L -1 3.5 L 4.5 -3" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">01 Math &amp; Autograd</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#34d399">SHIPPED · NUMPY</text>
+  </g>
+
+  <!-- Stage 2: Completed -->
+  <g transform="translate(296, 68)">
+    <circle cx="0" cy="0" r="11" fill="#064e3b" stroke="#34d399" stroke-width="2" />
+    <path d="M -4 0.5 L -1 3.5 L 4.5 -3" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">02 ReAct Agent</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#34d399">SHIPPED · TOOLS</text>
+  </g>
+
+  <!-- Stage 3: Next Up -->
+  <g transform="translate(492, 68)">
+    <circle cx="0" cy="0" r="11" fill="#172554" stroke="#60a5fa" stroke-width="2" />
+    <circle cx="0" cy="0" r="4" fill="#60a5fa" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#e2e8f0">03 Hybrid RAG</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#60a5fa">NEXT UP · RRF</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(688, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0f172a" stroke="#334155" stroke-width="2" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#94a3b8">04 PyTorch + MLflow</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#64748b">QUEUED</text>
+  </g>
+
+  <!-- Stage 5 -->
+  <g transform="translate(884, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0f172a" stroke="#334155" stroke-width="2" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#94a3b8">05 BPE &amp; Mini-GPT</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#64748b">QUEUED</text>
+  </g>
+
+  <!-- Stage 6 -->
+  <g transform="translate(1080, 68)">
+    <circle cx="0" cy="0" r="9" fill="#0f172a" stroke="#334155" stroke-width="2" />
+    <text x="0" y="30" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#94a3b8">06 LoRA &amp; Serving</text>
+    <text x="0" y="48" text-anchor="middle" class="mono" font-size="10.5" fill="#64748b">QUEUED</text>
+  </g>
+</svg>

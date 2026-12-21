@@ -1,60 +1,118 @@
-# Yekeen Maadan
+<div align="center">
+  <a href="https://www.maadan.dev" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+      <img alt="Yekeen Maadan — AI & Backend Engineer" src="./assets/header-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-**AI & Backend Engineer** · **B.Sc. Mathematics (FUNAAB)** · **AI Engineering Fellow at Learn2Earn (Talent Nation), Lagos**
+<p align="center">
+  <a href="https://www.maadan.dev"><b>Portfolio</b></a> ·
+  <a href="https://www.maadan.dev/resume"><b>Interactive Resume</b></a> ·
+  <a href="https://www.maadan.dev/writing"><b>Writing</b></a> ·
+  <a href="https://www.linkedin.com/in/abdulyekeenmaadan"><b>LinkedIn</b></a> ·
+  <a href="https://x.com/maadan_dev"><b>X / Twitter</b></a> ·
+  <a href="mailto:maadan.dev@gmail.com"><b>maadan.dev@gmail.com</b></a>
+</p>
 
-I build reliable LLM pipelines, retrieval & evaluation systems, and backend APIs in Python and Go — grounded in first-principles mathematics and verified with automated tests.
+<p align="center">
+  <a href="https://github.com/maadan-dev/ai-engineering-lab/actions/workflows/ci.yml">
+    <img src="https://github.com/maadan-dev/ai-engineering-lab/actions/workflows/ci.yml/badge.svg" alt="Python Labs CI" />
+  </a>
+  <a href="https://github.com/maadan-dev/nextrole-ng/actions/workflows/go-ci.yml">
+    <img src="https://github.com/maadan-dev/nextrole-ng/actions/workflows/go-ci.yml/badge.svg" alt="Go Backend CI" />
+  </a>
+</p>
 
-## Featured AI & Backend Engineering
+---
 
-### [AI Engineering Lab & Math Playground](https://github.com/maadan-dev/ai-engineering-lab)
-Hands-on AI engineering build repository, 68-problem DSA gym, and live client-side [Math for AI Playground](https://maadan-dev.github.io/ai-engineering-lab/playground.html) (30/30 offline `pytest` passing in CI).
+### Flagship Systems
 
-- **Lab 01 — Math & Autograd from Scratch:** Vectorized NumPy cosine similarity, numerically stable softmax, Log-Sum-Exp cross-entropy, scalar autograd DAG (`Value`), and a vanilla-SGD XOR MLP verified against finite differences.
-- **Lab 02 — Zero-Framework Tool-Calling Agent:** Pure-Python ReAct loop with Pydantic tool schemas, AST-safe calculator (no `eval()`), structured error recovery, `max_steps` guardrails, JSON execution traces, and live Groq CLI support.
-- **Next Up:** Hybrid RAG (BM25 + dense RRF + cross-encoder reranker + Recall@k/MRR evals), PyTorch + MLflow, Mini-GPT, and LoRA fine-tuning.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maadan-dev/ai-engineering-lab"><b>AI Engineering Lab &amp; Math Playground</b></a>
+      <br />
+      <sub><code>Python</code> · <code>NumPy</code> · <code>Pydantic</code> · <code>Pytest (30/30 CI)</code></sub>
+      <p>
+        First-principles AI engineering build track &amp; live client-side
+        <a href="https://maadan-dev.github.io/ai-engineering-lab/playground.html">Math Playground</a>.
+        Completed Lab 01 (vectorized cosine similarity, stable softmax, Log-Sum-Exp, scalar autograd DAG + XOR MLP) and Lab 02 (zero-framework Python ReAct agent, AST-safe calculator, JSON traces).
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maadan-dev/company-policy-rag"><b>Company Policy RAG</b></a>
+      <br />
+      <sub><code>FastAPI</code> · <code>FastEmbed</code> · <code>Groq</code> · <code>93.3% Eval</code></sub>
+      <p>
+        Source-grounded RAG API with section-based Markdown chunking, local ONNX
+        <code>BAAI/bge-small-en-v1.5</code> asymmetric embeddings, <code>top_k = 5 → 8</code> recall ablation, two-layer refusal enforcement, and post-generation verbatim citation verification (<code>14/15</code> passing, <code>0</code> hallucinations).
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maadan-dev/nextrole-ng"><b>NextRole NG</b></a> ·
+      <a href="https://www.maadan.dev/projects/nextrole-ng"><sub>Case Study ↗</sub></a>
+      <br />
+      <sub><code>Go net/http</code> · <code>Groq SSE</code> · <code>React/TS</code> · <code>~88% Go Cov</code></sub>
+      <p>
+        Nigerian job-market CV analysis &amp; optimization platform (<a href="https://nextroleng.tech">nextroleng.tech</a>).
+        Modular Go backend with native PDF/DOCX extraction, two-stage deterministic <code>CVFacts</code> pipeline, 24h SHA-256 Supabase cache, and <code>-race</code> CI.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maadan-dev/python-project-series"><b>Python Project Series · Invoice API</b></a> ·
+      <a href="https://invoice-api.maadan.dev/docs"><sub>API Docs ↗</sub></a>
+      <br />
+      <sub><code>FastAPI</code> · <code>SQLite</code> · <code>Pydantic</code> · <code>ReportLab</code></sub>
+      <p>
+        Five progressive Python builds culminating in a deployed Invoice REST API with relational integrity (<code>PRAGMA foreign_keys = ON</code>, <code>CHECK</code> constraints) and on-demand PDF streaming, alongside <a href="https://github.com/maadan-dev/python-dojo">Python Dojo</a> (80 drills).
+      </p>
+    </td>
+  </tr>
+</table>
 
-### [Company Policy RAG](https://github.com/maadan-dev/company-policy-rag)
-Source-grounded FastAPI Retrieval-Augmented Generation service answering company policy questions with verifiable `doc_id#section` citations.
+<div align="center">
+  <a href="https://maadan-dev.github.io/ai-engineering-lab/" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-progress-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/lab-progress-light.svg" />
+      <img alt="AI Engineering Lab 6-Stage Build Roadmap" src="./assets/lab-progress-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
-- Section-based Markdown chunking, local ONNX `BAAI/bge-small-en-v1.5` asymmetric embeddings (`FastEmbed`), and exact cosine retrieval (`top_k = 8` after `top_k = 5 → 8` recall ablation).
-- Two-layer refusal enforcement + post-generation verbatim quote verification (`app/validation.py`) with strict JSON schema outputs (`temperature = 0`).
-- **14/15 (93.3%)** fully correct across answerable & refusal benchmarks in `results.csv` with **0** hallucinated answers and documented cross-document failure analysis.
+---
 
-### [NextRole NG](https://github.com/maadan-dev/nextrole-ng) · [Case Study](https://www.maadan.dev/projects/nextrole-ng)
-AI-powered CV analysis and optimization platform tailored for the Nigerian job market ([live app](https://nextroleng.tech)).
+### Selected Technical Writing
 
-- Modular Go `net/http` backend with native PDF/DOCX extraction, SSE streaming, 24h SHA-256 Supabase caching, and a two-stage deterministic Groq pipeline (`CVFacts` extraction → grounded generation).
-- ~88% Go test coverage with GitHub Actions CI (`-race`, `go vet`, `gofmt`).
+| Article | Focus |
+| :--- | :--- |
+| [**How I Stopped My CV Tool From Lying to Users**](https://www.maadan.dev/blog/hallucination-architecture) | Two-phase `CVFacts` extraction vs. generation to eliminate LLM hallucinations in NextRole NG |
+| [**The Bug Wasn't Where I Was Looking**](https://www.maadan.dev/blog/the-bug-wasnt-where-i-was-looking) | ε–δ boundary thinking, explicit contracts, and inter-service failure gaps |
+| [**How I Built a Client-Side Legal Document Generator**](https://www.maadan.dev/blog/client-side-pdf-generator) | Debugging 7 real `@react-pdf/renderer` & fontkit bugs (including Naira `₦` glyphs & ligatures) |
+| [**Motivation Is a Bug. Peer Pressure Is the Fix.**](https://www.maadan.dev/blog/motivation-is-a-bug) | Learn2Earn 01Edu Piscine & environment-driven engineering discipline |
 
-### [Python Project Series — Invoice REST API](https://github.com/maadan-dev/python-project-series)
-Five progressively built Python applications culminating in a deployed FastAPI + SQLite Invoice REST API ([API Docs](https://invoice-api.maadan.dev/docs)) with relational constraints (`PRAGMA foreign_keys = ON`, `CHECK`) and on-demand ReportLab PDF streaming.
+---
 
-### [Python Dojo](https://github.com/maadan-dev/python-dojo)
-Deliberate practice repository with 80 exercises across recursion, Big O complexity, hashing, and decorators — complete with specs, test suites, and complexity explanations.
+### Credentials & Stack
 
-## Credentials & Foundation
+| Track | Highlights |
+| :--- | :--- |
+| **Education & Fellowship** | **B.Sc. Mathematics** (FUNAAB) · **Learn2Earn AI Engineering Fellowship — Cohort 2** (Lagos; selected from ~50k applicants, 100% Go/Unix Piscine completion, 85% checkpoint) |
+| **Certifications** | **Hugging Face AI Agents Course Unit 1** (100%) · **Hugging Face LLM Course Unit 1** (100%) · **freeCodeCamp Python Developer** |
+| **AI & LLM Systems** | RAG Architecture · Tool-Calling Agents · Embeddings & Cosine Retrieval · Structured Outputs · Evaluation Harnesses · Groq & Gemini APIs · NumPy |
+| **Backend & Tooling** | Python · FastAPI · Go (`net/http`) · Pydantic · SQL / SQLite · Pytest · REST APIs · Supabase · TypeScript · React / Next.js · GitHub Actions |
 
-- **Hugging Face AI Agents Course — Unit 1: Fundamentals of Agents** (100%, Dec 2026)
-- **Hugging Face LLM Course — Unit 1: Fundamentals of LLMs** (100%, Dec 2026)
-- **Learn2Earn AI Engineering Fellowship — Cohort 2** (Selected from ~50k applicants; 100% Go/Unix Piscine quest completion, 85% final checkpoint)
-- **B.Sc. Mathematics** — Federal University of Agriculture, Abeokuta (FUNAAB)
-- **Python Developer Certification** — freeCodeCamp
+---
 
-## Cohort Contributions
-
-- Contributed test cases, starter stubs, and specifications to weekly cohort Python drills.
-- Reviewed peers' pull requests and facilitated a cohort teaching session on Python closures & decorators.
-- Built study trackers and learning tools adopted by fellow cohort members.
-
-## Tech Stack
-
-- **AI & LLM Systems:** RAG Architecture · Tool-Calling Agents · Embeddings & Cosine Retrieval · Structured Outputs · Evaluation Harnesses · Groq & Gemini APIs · NumPy
-- **Backend & Data:** Python · FastAPI · Go (`net/http`) · Pydantic · SQL / SQLite · Pytest · REST APIs · Supabase
-- **Frontend & Tooling:** TypeScript · React / Next.js · Git & GitHub Actions · Shopify Admin GraphQL
-
-## Connect
-
-- Portfolio & Writing: [maadan.dev](https://www.maadan.dev) · [Resume](https://www.maadan.dev/resume)
-- LinkedIn: [Abdulyekeen Maadan](https://www.linkedin.com/in/abdulyekeenmaadan)
-- X / Twitter: [@maadan_dev](https://x.com/maadan_dev)
-- Email: maadan.dev@gmail.com
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maadan-dev/maadan-dev/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maadan-dev/maadan-dev/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/maadan-dev/maadan-dev/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
